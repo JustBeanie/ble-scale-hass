@@ -1,5 +1,7 @@
 # BLE Scale - Home Assistant Integration
 
+[![cortisol: low](.github/low-cortisol.svg)](CONTRIBUTING.md#using-ai-tools)
+
 A Home Assistant custom integration for BLE Smart Scales, providing seamless reading of body composition data from 23+ BLE scale brands with support for Bluetooth proxies.
 
 ## Features

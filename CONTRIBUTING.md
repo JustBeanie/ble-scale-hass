@@ -4,7 +4,7 @@ Contributions are welcome and greatly appreciated! This document provides guidel
 
 ## Code of Conduct
 
-This project and everyone participating in it is governed by our Code of Conduct. By participating, you are expected to uphold this code.
+This project and everyone participating in it is governed by our [Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code.
 
 ## How Can I Contribute?
 
@@ -113,6 +113,26 @@ Use clear, descriptive commit messages:
 - Use the past tense for changes ("Changed behavior" not "Changes behavior")
 - Limit the first line to 72 characters
 - Reference issues and pull requests liberally after the first line
+
+## Using AI tools
+
+You're welcome to use AI assistants, code completion, or any other tools to
+help write your contribution. Disclosure is optional. You are responsible for
+everything you submit: make sure you understand it, that it's tested, and that
+you have the right to contribute it. Contributions are reviewed on quality,
+not on how they were produced.
+
+A few limits keep reviews sane:
+
+- One focused change per pull request. For anything large, open an issue
+  first so we can agree on the approach, then send it in reviewable pieces.
+- Be ready to explain every change and why it's needed.
+- Don't touch unrelated code, reformat files you didn't change, or weaken
+  tests to make them pass.
+- Automated pull requests, issues, and comments need a human who has read
+  them.
+
+Oversized or unexplained changes may be closed without a full review.
 
 ## License
 
